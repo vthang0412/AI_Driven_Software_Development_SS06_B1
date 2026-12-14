@@ -1,0 +1,13 @@
+# Quyết định sản phẩm & giao diện (AGENTS.md)
+
+1. **Điều hướng 3 màn hình, không đăng nhập:** Thanh điều hướng trên cùng gồm tên ứng dụng `Đặt phòng họp` và 3 mục `Đặt phòng`, `Phòng họp`, `Lịch của tôi`; mở web vào thẳng ứng dụng với người dùng `Nam`, không có màn hình đăng nhập hay đổi người dùng.
+2. **Màu thương hiệu `#b3121b`:** Tên ứng dụng `Đặt phòng họp`, mục đang chọn trên thanh điều hướng (chữ và gạch chân) và các nút hành động chính (`Đặt phòng`, `Đặt phòng này`, nút xác nhận chính) dùng màu đỏ `#b3121b`.
+3. **Trình bày danh sách bằng thẻ:** Mọi danh sách trên web (`Phòng họp` và `Lịch của tôi`) đều hiển thị bằng thẻ (`card`), không dùng `<table>`, bố cục tự co giãn để xem được trên điện thoại mà không bị tràn ngang.
+4. **Hiển thị ngày dạng `DD/MM/YYYY`:** Mọi ngày hiển thị cho người dùng trên giao diện (bộ lọc ngày ở `Phòng họp`, ngày trên thẻ `Lịch của tôi`) viết theo định dạng `ngày/tháng/năm` (ví dụ `14/12/2026`).
+5. **Màn hình `Phòng họp` xem chỗ trống theo ngày và đặt nhanh:** Có bộ chọn/hiển thị ngày (`Ngày: DD/MM/YYYY`) và thẻ từng phòng gồm tên phòng, sức chứa (`Sức chứa: X người`), các khung giờ đã đặt còn hiệu lực trong ngày (`HH:MM–HH:MM đã đặt`) hoặc `Còn trống cả ngày`, kèm nút `Đặt phòng này` để chuyển sang `Đặt phòng` với phòng và ngày đang chọn được điền sẵn.
+6. **Không thêm, sửa, xóa phòng họp:** Trên giao diện `Phòng họp` (và toàn bộ ứng dụng) chỉ cho xem phòng và chuyển sang đặt phòng, không có nút hay biểu mẫu thêm, sửa hoặc xóa phòng.
+7. **Màn hình `Lịch của tôi` chỉ hiện lịch của `Nam`:** Chỉ liệt kê các lịch đặt của `Nam` (không hiển thị lịch của người khác như `Hà`); mỗi thẻ gồm tiêu đề cuộc họp, tên phòng, `DD/MM/YYYY · HH:MM–HH:MM` và huy hiệu trạng thái (`Đã đặt` hoặc `Đã hủy`).
+8. **Không chép dữ liệu giả từ mockup:** Không đưa các mục chỉ có trong ảnh thiết kế (như `Ôn tập sprint`) vào cơ sở dữ liệu hay giao diện; `Lịch của tôi` chỉ hiển thị dữ liệu thật từ hệ thống.
+9. **Hủy lịch chỉ đổi trạng thái, không xóa dòng:** Khi hủy một lịch `Đã đặt`, thẻ đó vẫn được giữ lại trên `Lịch của tôi` với huy hiệu `Đã hủy` và ẩn nút `Hủy lịch`, đồng thời khung giờ đó không còn hiện `đã đặt` trên `Phòng họp` và có thể đặt lại.
+10. **Hỏi xác nhận trước khi hủy lịch:** Bấm `Hủy lịch` phải hiện hộp thoại/bước hỏi xác nhận; chỉ khi người dùng đồng ý mới đổi trạng thái sang `Đã hủy`, nếu từ chối thì giữ nguyên `Đã đặt`.
+11. **Ngôn ngữ tiếng Việt cho toàn bộ giao diện mới:** Mọi nhãn, trạng thái, hộp thoại xác nhận, trạng thái trống và thông báo thành công/lỗi trên tất cả màn hình và thao tác (bao gồm thao tác hủy lịch) đều hiển thị bằng tiếng Việt.
